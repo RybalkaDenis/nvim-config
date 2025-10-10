@@ -24,6 +24,7 @@ Plug 'jelera/vim-javascript-syntax'
 Plug 'hashivim/vim-terraform'
 Plug 'ekalinin/dockerfile.vim'
 Plug 'yegappan/grep'
+Plug 'christoomey/vim-tmux-navigator'
 
 " ES2015 code snippets (Optional)
 Plug 'epilande/vim-es2015-snippets'
@@ -127,5 +128,36 @@ augroup SyntaxSettings
 augroup END
 
 inoremap <expr> <cr> coc#pum#visible() ? coc#pum#confirm() : "\<CR>"
+
+" ============================================================================
+" Vim-tmux-navigator configuration
+" ============================================================================
+" Don't use default mappings (we'll set our own)
+let g:tmux_navigator_no_mappings = 1
+
+" Save the current buffer before navigating
+let g:tmux_navigator_save_on_switch = 2
+
+" Disable tmux navigator when zoomed in tmux
+let g:tmux_navigator_disable_when_zoomed = 1
+
+" Custom key mappings for vim-tmux-navigator
+" Ctrl-h/j/k/l for direct navigation
+nnoremap <silent> <C-h> :TmuxNavigateLeft<cr>
+nnoremap <silent> <C-j> :TmuxNavigateDown<cr>
+nnoremap <silent> <C-k> :TmuxNavigateUp<cr>
+nnoremap <silent> <C-l> :TmuxNavigateRight<cr>
+
+" Ctrl-w h/j/k/l for vim-style navigation
+nnoremap <silent> <C-w>h :TmuxNavigateLeft<cr>
+nnoremap <silent> <C-w>j :TmuxNavigateDown<cr>
+nnoremap <silent> <C-w>k :TmuxNavigateUp<cr>
+nnoremap <silent> <C-w>l :TmuxNavigateRight<cr>
+
+" Ctrl-w with arrow keys
+nnoremap <silent> <C-w><Left> :TmuxNavigateLeft<cr>
+nnoremap <silent> <C-w><Down> :TmuxNavigateDown<cr>
+nnoremap <silent> <C-w><Up> :TmuxNavigateUp<cr>
+nnoremap <silent> <C-w><Right> :TmuxNavigateRight<cr>
 
 

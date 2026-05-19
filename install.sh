@@ -27,8 +27,8 @@ mkdir -p ~/.config/nvim
 
 # Download configs
 echo -e "${YELLOW}⬇️  Downloading configuration files...${NC}"
-curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/main/.vimrc -o ~/.vimrc
-curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/main/init.vim -o ~/.config/nvim/init.vim
+curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/master/.vimrc -o ~/.vimrc
+curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/master/init.vim -o ~/.config/nvim/init.vim
 
 echo -e "${GREEN}✓ Config files installed!${NC}"
 

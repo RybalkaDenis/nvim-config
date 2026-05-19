@@ -34,7 +34,7 @@ Complete Neovim and Vim configuration optimized for **React, TypeScript, and Jav
 ### One-liner (Mac/Linux)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/master/install.sh | bash
 ```
 
 Or manually:
@@ -48,8 +48,8 @@ mv ~/.config/nvim/init.vim ~/.config/nvim/init.vim.backup 2>/dev/null
 mkdir -p ~/.config/nvim
 
 # Download configs
-curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/main/.vimrc -o ~/.vimrc
-curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/main/init.vim -o ~/.config/nvim/init.vim
+curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/master/.vimrc -o ~/.vimrc
+curl -fsSL https://raw.githubusercontent.com/RybalkaDenis/nvim-config/master/init.vim -o ~/.config/nvim/init.vim
 
 echo "✓ Config files installed!"
 ```

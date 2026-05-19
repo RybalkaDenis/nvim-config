@@ -10,6 +10,17 @@ YELLOW='\033[1;33m'
 RED='\033[0;31m'
 NC='\033[0m' # No Color
 
+# Install Neovim on Linux if missing
+if ! command -v nvim &> /dev/null && [ "$(uname -s)" = "Linux" ]; then
+    echo -e "${YELLOW}📥 Installing Neovim...${NC}"
+    curl -fLo /tmp/nvim.tar.gz \
+        https://github.com/neovim/neovim/releases/latest/download/nvim-linux-x86_64.tar.gz
+    sudo tar -xzf /tmp/nvim.tar.gz -C /opt/
+    sudo ln -sf /opt/nvim-linux-x86_64/bin/nvim /usr/local/bin/nvim
+    rm -f /tmp/nvim.tar.gz
+    echo -e "${GREEN}✓ Neovim installed${NC}"
+fi
+
 # Backup existing configs
 echo -e "${YELLOW}📦 Backing up existing configs...${NC}"
 if [ -f ~/.vimrc ]; then
